@@ -5,7 +5,7 @@
         "login": "cyn",
         "role": "admin",
         "status": "default",
-        "password_hash": "ed13d35f710a6e65b36ee8620d5b94cd11849a473bf5e8a691fadddf71dd0f93d319a02ec2ff84f6d7607a3928cd1886d2b42aedd553debd40fe0bcfea09dc33",
+        "password_hash": "b6ad34b0b6b7e38f878a513b3f7927ebeb4cffb01aeb6d9fd9f9ad67fbc76517",
         "hwid_hash": "eaf4c00318b3c5038a0d53d5e7bf3866f85149872e3cd3008a2fb51c4c662964",
         "history": "The account was created on 01.09.2024",
         "license_until": "31.12.2027"
