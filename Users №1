@@ -15,7 +15,7 @@
         "login": "Hizashi",
         "role": "user",
         "status": "disable",
-        "password_hash": "170cae523b049e95c71790551878356b703a5daf0bdf542501ab27ea0d39f947",
+        "password_hash": "Unknown",
         "hwid_hash": "25f530ab3759266e75bfa7b7df29a9cf492976d6d9013a7b788ed9dd44e9a6ca",
         "history": "The account was created on 04.01.2026\n\nThe user has been approved to rewrite the account password. 27.02.2026\n\n[!] The account has been disabled due to inactivity. Date 26.03.2026",
         "license_until": "31.12.2027"
@@ -24,7 +24,7 @@
         "login": "cyn123",
         "role": "admin",
         "status": "suspicious",
-        "password_hash": "12276e8207a56e88b7d52aa7f3b6fcd74c73b80e3814b4bc820cee615d88135e",
+        "password_hash": "Unknown",
         "hwid_hash": "eaf4c00318b3c5038a0d53d5e7bf3866f85149872e3cd3008a2fb51c4c662964",
         "history": "Test account\n\nThe account is awaiting deletion. Date 27.03.2026",
         "license_until": "31.12.2027"
@@ -33,7 +33,7 @@
         "login": "forzet125",
         "role": "user",
         "status": "blocked",
-        "password_hash": "09ad188224bf3515d92e465ad5bfbfc38b25e3002cc86f430b958c0aa4667090",
+        "password_hash": "Unknown",
         "hwid_hash": "33710490fb372158b5e626e1c41e105961c81c9200fb8dd86831d21d24e58763",
         "history": "The account was created on 27.03.2026\n\n[!] The account was blocked by the administrator cyn on forever. reason not specified. Blocking date 28.03.2026",
         "license_until": "31.03.2026"
