@@ -49,12 +49,12 @@
       },
 
       {
-        "login": "6",
+        "login": "Ytabion",
         "role": "user",
         "status": "disable",
-        "password_hash": "09ad188224bf3515d92e465ad5bfbfc38b25e3002cc86f430b958c0aa4667090",
-        "hwid_hash": "33710490fb372158b5e626e1c41e105961c81c9200fb8dd86831d21d24e58763",
-        "history": "\n\n[!] The account has been disabled due to inactivity. Date 27.03.2026\n\n[!] The account has been returned to activity. Date 27.03.2026\n\n[!] The account has been disabled due to inactivity. Date 27.03.2026\n\n[!] The account has been returned to activity. ",
+        "password_hash": "42ad28944380f770cf17432c3494c07c32f680173b42c3562888f096e738ef7a",
+        "hwid_hash": "Unknown",
+        "history": "",
         "license_until": "2024-01-01"
       },
       {
@@ -72,6 +72,7 @@
         "status": "suspicious",
         "password_hash": "8",
         "hwid_hash": "8",
+        "history": \n\n[!] The account has been disabled due to inactivity. Date 27.03.2026\n\n[!] The account has been returned to activity. Date 27.03.2026\n\n[!] The account has been disabled due to inactivity. Date 27.03.2026\n\n[!] The account has been returned to activity. 
         "license_until": "2024-01-01"
       },
       {
