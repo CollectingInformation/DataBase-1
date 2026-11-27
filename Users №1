@@ -39,12 +39,12 @@
         "license_until": "31.03.2026"
       },
       {
-        "login": "5",
+        "login": "m3rphy",
         "role": "user",
-        "status": "disable",
-        "password_hash": "5",
-        "hwid_hash": "5",
-        "history": "[!] The account was temporarily blocked by the administrator cyn on 7d. reason not specified. Data 26.03.2026",
+        "status": "default",
+        "password_hash": "d1d06935b248e466620afffa750362009af31c1a0d78aef8838aa07074f2edcc",
+        "hwid_hash": "Unknown",
+        "history": "The account was created on 28.11.2026",
         "license_until": "2024-01-01"
       },
 
@@ -63,6 +63,7 @@
         "status": "disable",
         "password_hash": "7",
         "hwid_hash": "7",
+        "history": "[!] The account was temporarily blocked by the administrator cyn on 7d. reason not specified. Data 26.03.2026",
         "license_until": "2024-01-01"
       },
       {
