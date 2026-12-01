@@ -41,7 +41,7 @@
       {
         "login": "m3rphy",
         "role": "user",
-        "status": "disable",
+        "status": "default",
         "password_hash": "d1d06935b248e466620afffa750362009af31c1a0d78aef8838aa07074f2edcc",
         "hwid_hash": "Unknown",
         "history": "The account was created on 28.11.2026",
