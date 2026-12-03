@@ -14,9 +14,9 @@
       {
         "login": "Hizashi",
         "role": "user",
-        "status": "disable",
+        "status": "default",
         "password_hash": "Unknown",
-        "hwid_hash": "25f530ab3759266e75bfa7b7df29a9cf492976d6d9013a7b788ed9dd44e9a6ca",
+        "hwid_hash": "b6ad34b0b6b7e38f878a513b3f7927ebeb4cffb01aeb6d9fd9f9ad67fbc76517",
         "history": "The account was created on 04.01.2026\n\nThe user has been approved to rewrite the account password. 27.02.2026\n\n[!] The account has been disabled due to inactivity. Date 26.03.2026",
         "license_until": "31.12.2027"
       },
