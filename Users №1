@@ -11,16 +11,16 @@
         "password_hash": "b6ad34b0b6b7e38f878a513b3f7927ebeb4cffb01aeb6d9fd9f9ad67fbc76517",
         "hwid_hash": "eaf4c00318b3c5038a0d53d5e7bf3866f85149872e3cd3008a2fb51c4c662964",
         "history": "The account was created on 01.09.2024",
-        "license_until": "31.12.2025"
+        "license_until": "31.12.2029"
       },
       {
         "login": "Hizashi",
         "role": "user",
-        "status": "disable",
+        "status": "dedault",
         "password_hash": "Unknown",
         "hwid_hash": "b6ad34b0b6b7e38f878a513b3f7927ebeb4cffb01aeb6d9fd9f9ad67fbc76517",
-        "history": "The account was created on 04.01.2026\n\nThe user has been approved to rewrite the account password. 27.02.2026\n\n[!] The account has been disabled due to inactivity. Date 26.03.2026",
-        "license_until": "31.12.2027"
+        "history": "The account was created on 04.01.2026\n\nThe user has been approved to rewrite the account password. 27.02.2026\n\n[!] The account has been disabled due to inactivity. Date 26.03.2026\n\n[!] Account is now active. Date: 05.12.2026",
+        "license_until": "14.01.2027"
       },
       {
         "login": "cyn123",
