@@ -2,7 +2,7 @@
   "data": {
     "auth": "ON",
     "work": "OFF",
-    "work_until": "2027-12-31 23:59:59",
+    "work_until": "09.12.2026 23:59:59",
     "users": [
       {
         "login": "cyn",
