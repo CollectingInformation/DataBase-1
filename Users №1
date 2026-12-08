@@ -1,7 +1,7 @@
 {
   "data": {
     "auth": "ON",
-    "work": "OFF",
+    "work": "ON",
     "work_until": "09.12.2026 23:59:59",
     "users": [
       {
