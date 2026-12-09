@@ -1,8 +1,8 @@
 {
   "data": {
     "auth": "ON",
-    "work": "ON",
-    "work_until": "09.12.2026 16:00:00 MSK",
+    "work": "OFF",
+    "work_until": "10.12.2026 15:30:00 MSK",
     "users": [
       {
         "login": "cyn",
