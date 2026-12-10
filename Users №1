@@ -8,7 +8,7 @@
         "login": "cyn",
         "role": "admin",
         "status": "default",
-        "password_hash": "b6ad34b0b6b7e38f878a513b3f7927ebeb4cffb01aeb6d9fd9f9ad67fbc76517",
+        "password_hash": "65e84be33532fb784c48129675f9eff3a682b27168c0ea744b2cf58ee02337c5",
         "hwid_hash": "eaf4c00318b3c5038a0d53d5e7bf3866f85149872e3cd3008a2fb51c4c662964",
         "history": "The account was created on 01.09.2024",
         "license_until": "31.12.2029"
@@ -29,7 +29,7 @@
         "password_hash": "b6ad34b0b6b7e38f878a513b3f7927ebeb4cffb01aeb6d9fd9f9ad67fbc76517",
         "hwid_hash": "eaf4c00318b3c5038a0d53d5e7bf3866f85149872e3cd3008a2fb51c4c662964",
         "history": "Test account\n\nThe account is awaiting deletion. Date 27.03.2026",
-        "license_until": "31.12.2027"
+        "license_until": "31.12.2029"
       },
       {
         "login": "forzet125",
@@ -56,7 +56,7 @@
         "password_hash": "b6ad34b0b6b7e38f878a513b3f7927ebeb4cffb01aeb6d9fd9f9ad67fbc76517",
         "hwid_hash": "Unknown",
         "history": "The account was created on 25.11.2026",
-        "license_until": "2024-01-01"
+        "license_until": "31.12.2027"
       },
       {
         "login": "7",
