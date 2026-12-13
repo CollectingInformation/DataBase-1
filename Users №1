@@ -1,6 +1,6 @@
 {
   "data": {
-    "auth": "OFF",
+    "auth": "ON",
     "work": "ON",
     "work_until": "13.12.2026.  Reason: Updating",
     "users": [
