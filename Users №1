@@ -2,7 +2,7 @@
   "data": {
     "auth": "ON",
     "work": "OFF,
-    "work_until": "Temporarily unavailable. Reason unknown.",
+    "work_until": "unknown. Reason unknown.",
     "users": [
       {
         "login": "cyn",
