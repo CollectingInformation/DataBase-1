@@ -1,6 +1,6 @@
 {
   "data": {
-    "auth": "OFF",
+    "auth": "ON",
     "work": "OFF,
     "work_until": "Temporarily unavailable. Reason unknown.",
     "users": [
