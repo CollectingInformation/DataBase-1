@@ -1,7 +1,7 @@
 {
   "data": {
     "auth": "ON",
-    "work": "OFF,
+    "work": "ON,
     "work_until": "unknown. Reason unknown.",
     "users": [
       {
